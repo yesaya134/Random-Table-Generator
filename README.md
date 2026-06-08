@@ -1,1 +1,3 @@
-# Random-Table-Generator
+# Random Table Generator
+
+A repository for software course
